@@ -1,21 +1,7 @@
-Nama       : vicky
+Nama       : vicky 
 Plat       : 1234
-Jenis      : mobil
-Jam Masuk  : 3
+Jenis      : motor
+Jam Masuk  : 1
 Jam Keluar : 2
-Biaya      : 5000
-----------------------------------------
-Nama       : faid
-Plat       : 1234
-Jenis      : motor
-Jam Masuk  : 2
-Jam Keluar : 5
-Biaya      : 9000
-----------------------------------------
-Nama       : RIfqi
-Plat       : 1234abcd
-Jenis      : motor
-Jam Masuk  : 3
-Jam Keluar : 5
-Biaya      : 6000
+Biaya      : 3000
 ----------------------------------------

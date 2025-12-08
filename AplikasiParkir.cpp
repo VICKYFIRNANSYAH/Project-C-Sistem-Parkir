@@ -80,7 +80,16 @@ void simpanRiwayat(Kendaraan *k, int keluar, int biaya) {
 // HITUNG BIAYA
 // =====================================================
 int hitungBiaya(int masuk, int keluar, string jenis) {
-    int lama = keluar - masuk;
+    int lama;
+
+    // Jika jam keluar lebih kecil → berarti melewati tengah malam
+    if (keluar < masuk) {
+        lama = (keluar + 24) - masuk;
+    } else {
+        lama = keluar - masuk;
+    }
+
+    // Minimal 1 jam
     if (lama <= 0) lama = 1;
 
     int tarif = (jenis == "mobil") ? 5000 : 3000;
@@ -186,14 +195,44 @@ void tampilkanParkir() {
         return;
     }
 
-    cout << "\n=== Kendaraan Sedang Parkir ===\n";
+    cout << "\n========== DAFTAR KENDARAAN PARKIR ==========\n";
+
+    // Header tabel
+    cout << "No  " 
+         << "Nama                 "
+         << "Plat           "
+         << "Jenis     "
+         << "Jam Masuk\n";
+
+    cout << "------------------------------------------------------------\n";
+
     for (int i = 0; i < jumlah; i++) {
         Kendaraan *k = &parkir[i];
-        cout << i + 1 << ". " << k->nama 
-             << " | " << k->plat
-             << " | " << k->jenis
-             << " | Jam Masuk: " << k->jamMasuk << endl;
+
+        // Convert nomor ke string
+        string no = to_string(i + 1);
+
+        // Kolom manual pakai padding spasi
+        string nama = k->nama;
+        while (nama.length() < 20) nama += " ";
+
+        string plat = k->plat;
+        while (plat.length() < 13) plat += " ";
+
+        string jenis = k->jenis;
+        while (jenis.length() < 9) jenis += " ";
+
+        cout << no;
+        if (no.length() == 1) cout << "   ";  
+        else cout << "  ";
+
+        cout << nama
+             << plat
+             << jenis
+             << k->jamMasuk << endl;
     }
+
+    cout << "------------------------------------------------------------\n";
 }
 
 // =====================================================
