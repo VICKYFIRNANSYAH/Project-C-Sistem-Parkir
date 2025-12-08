@@ -9,11 +9,12 @@ struct Kendaraan {
     int jamMasuk;
 };
 
+
 Kendaraan parkir[100];
 int jumlah = 0;
 
 // =====================================================
-// CEK PLAT SUDAH ADA
+// CEK PLAT SUDAH ADA/BELUM
 // =====================================================
 bool platSudahAda(string plat) {
     for (int i = 0; i < jumlah; i++) {

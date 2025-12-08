@@ -12,3 +12,10 @@ Jam Masuk  : 2
 Jam Keluar : 5
 Biaya      : 9000
 ----------------------------------------
+Nama       : RIfqi
+Plat       : 1234abcd
+Jenis      : motor
+Jam Masuk  : 3
+Jam Keluar : 5
+Biaya      : 6000
+----------------------------------------
